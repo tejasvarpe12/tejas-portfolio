@@ -3,470 +3,331 @@
 
 <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>TEjAS POSRTFOLIO</title>
+    <title>Tejas Varpe | React.js Developer</title>
+    <meta name="description" content="Tejas Varpe is a React.js developer in Pune, India, with 5+ years of experience building web applications with React, TypeScript, Redux and Node.js." />
+    <meta name="theme-color" content="#14191f" />
+    <link rel="icon" type="image/png" href="./assets/favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Dongle:wght@700&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
-        integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
-        crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <!-- Favicon -->
-    <link id='favicon' rel="shortcut icon" href="./assets/tejas-image.jpg" type="image/x-png">
+    <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
+    <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Header Section Start -->
-    <!-- navbar -->
-    <header>
-        <nav class="navbar">
-            <div class="nav-container">
-                <a href="#" class="nav-logo">
-                    <img src="./assets/tejas-image.jpg" alt="Logo" class="logo-icon">
-                </a>
-                <ul class="nav-menu">
-                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
-                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-                    <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
-                    <li class="nav-item"><a href="#work" class="nav-link">work</a></li>
-                    <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
-                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-                <h1 class="name">TEjAS</h1>
-                <div class="nav-icon">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </div>
-            </div>
+    <header class="site-header">
+        <a href="#home" class="brand">Tejas Varpe</a>
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#work">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#skills">Skills</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
-    <!-- Header Section End -->
 
-    <!-- Hero section Start -->
-    <section class="home" id="home">
-       
-        <div class="content">
-            <h2>Hi There,<br /> I'm <span>Tejas Varpe</span></h2>
-            <p>I am into <span>Full Stack Development!</span></p>
-            <!-- <a href="#about" class="btn"><span>About Me</span>
-                <i class="fas fa-arrow-circle-down"></i>
-            </a> -->
-            
-        </div>
-        <div class="image">
-            <img  class="tilt" src="./assets/tejas-hero-image.jpg" alt="">
-        </div>
-    </section>
-    
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" id="home">
+            <canvas id="dots" aria-hidden="true"></canvas>
+            <div class="hero-copy">
+                <p class="hero-role">React.js developer in Pune, India</p>
+                <h1>Tejas Varpe</h1>
+                <p class="hero-intro">I build fast, scalable web applications for enterprise clients including Bank of America, KPMG and Microsoft.</p>
+                <div class="actions">
+                    <a class="button primary" href="#work">See my projects</a>
+                    <a class="button" href="./assets/resume/Tejas_Varpe_CV.pdf" target="_blank" rel="noopener">Open resume</a>
+                </div>
+                <ul class="socials">
+                    <li><a href="https://www.linkedin.com/in/tejasvarpe12" target="_blank" rel="noopener">LinkedIn</a></li>
+                    <li><a href="https://github.com/tejasvarpe12" target="_blank" rel="noopener">GitHub</a></li>
+                    <li><a href="https://x.com/tejasvarpe12" target="_blank" rel="noopener">X</a></li>
+                    <li><a href="https://www.instagram.com/tejas.varpe" target="_blank" rel="noopener">Instagram</a></li>
+                </ul>
+            </div>
+            <div class="hero-photo">
+                <img src="./assets/tejas-cutout.webp" width="1254" height="1080" alt="Portrait of Tejas Varpe in a navy blazer and white shirt" fetchpriority="high" />
+            </div>
+        </section>
 
-    <!-- Hero secction End -->
-    <!-- social icons -->
-    <div class="heart">
-        <div class="socials">
-            <ul class="social-icons">
-                <li><a class="linkedin" aria-label="LinkedIn" href="https://www.linkedin.com/in/tejasvarpe12" target="_blank"><i class="fab fa-linkedin"></i></a></li>
-                <li><a class="github" aria-label="GitHub" href="https://github.com/tejasvarpe12" target="_blank"><i class="fab fa-github"></i></a></li>
-                <li><a class="twitter" aria-label="Twitter" href="https://x.com/tejasvarpe12" target="_blank"><i class="fab fa-twitter"></i></a></li>
-                <li><a class="instagram" aria-label="Instagram" href="https://www.instagram.com/tejas.varpe" target="_blank"><i class="fab fa-instagram" target="_blank"></i></a></li>
+        <!-- Key figures, from the resume -->
+        <dl class="stats" aria-label="Key figures">
+            <div><dt>years building web applications</dt><dd><span data-count="5">5</span>+</dd></div>
+            <div><dt>React components built for KPMG's audit platform</dt><dd><span data-count="15">15</span>+</dd></div>
+            <div><dt>less deployment time at Collabera with CI/CD</dt><dd><span data-count="30">30</span>%</dd></div>
+            <div><dt>less development time at Ascendion with reusable components</dt><dd><span data-count="20">20</span>%</dd></div>
+        </dl>
+
+        <!-- About -->
+        <section class="band about" id="about">
+            <h2>About me</h2>
+            <div>
+                <p class="lead">I work mainly in React, TypeScript and Redux, and I can take a feature all the way through to Node.js, Express and MongoDB.</p>
+                <p>Right now I'm at Infosys, building responsive interfaces for Bank of America. I like turning wireframes into production-ready screens, building components that other developers can reuse, and keeping releases quick and reliable with CI/CD. Away from the keyboard you'll find me playing cricket, at the gym or trying out a new gadget.</p>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="band work" id="work">
+            <h2>Projects</h2>
+            <p class="section-note">Preview QKart and QTrip right here. Their free servers can take up to a minute to wake up.</p>
+            <div class="projects">
+                <article class="project featured">
+                    <div class="art qkart"><img src="./assets/project-images/qkart.png" width="1136" height="1136" alt="" loading="lazy" /></div>
+                    <div class="project-copy">
+                        <h3>QKart</h3>
+                        <p>An e-commerce application covering the whole shopping journey, front end and back end.</p>
+                        <ul>
+                            <li>Multiple authentication schemes, shopping cart and checkout</li>
+                            <li>Debounced product search with form and error handling</li>
+                            <li>REST APIs in a layered structure, backed by MongoDB</li>
+                            <li>Unit and integration tests</li>
+                        </ul>
+                        <p class="stack">React, Node.js, MongoDB, REST API</p>
+                        <p class="links">
+                            <button class="preview-button" type="button" data-preview="https://varpe1996-me-qkart-frontend-v2.vercel.app/" data-name="QKart" aria-label="Preview QKart" hidden>Preview</button>
+                            <a href="https://varpe1996-me-qkart-frontend-v2.vercel.app/" target="_blank" rel="noopener" aria-label="QKart live site">Live site</a>
+                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_QKART_FRONTEND_V2" target="_blank" rel="noopener" aria-label="QKart source code">Source code</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="art qtify"><img src="./assets/project-images/qtify.png" width="401" height="352" alt="" loading="lazy" /></div>
+                    <div class="project-copy">
+                        <h3>QTify</h3>
+                        <p>A song-browsing app with albums, carousels and genre filters, built from a Figma design.</p>
+                        <p class="stack">React, Material UI, Swiper</p>
+                        <p class="links">
+                            <a href="https://github.com/tejasvarpe12/L-square-QTify" target="_blank" rel="noopener" aria-label="QTify source code">Source code</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="art qtrip"><img src="./assets/project-images/qtrip.png" width="1136" height="1136" alt="" loading="lazy" /></div>
+                    <div class="project-copy">
+                        <h3>QTrip</h3>
+                        <p>A travel site for finding adventures in different cities, with multi-select filters, image carousels and reservations.</p>
+                        <p class="stack">HTML, CSS, JavaScript, Fetch API</p>
+                        <p class="links">
+                            <button class="preview-button" type="button" data-preview="https://tejas-qtrip-dynamic.vercel.app/" data-name="QTrip" aria-label="Preview QTrip" hidden>Preview</button>
+                            <a href="https://tejas-qtrip-dynamic.vercel.app/" target="_blank" rel="noopener" aria-label="QTrip live site">Live site</a>
+                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_QTRIPDYNAMIC" target="_blank" rel="noopener" aria-label="QTrip source code">Source code</a>
+                        </p>
+                    </div>
+                </article>
+
+                <article class="project">
+                    <div class="art xboard"><img src="./assets/project-images/xboard.png" width="1136" height="1136" alt="" loading="lazy" /></div>
+                    <div class="project-copy">
+                        <h3>XBoard</h3>
+                        <p>A news feed that brings together the latest stories on selected topics from Flipboard.</p>
+                        <p class="links">
+                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_BUILDOUT_XBOARD" target="_blank" rel="noopener" aria-label="XBoard source code">Source code</a>
+                        </p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="band experience" id="experience">
+            <h2>Experience</h2>
+            <div class="career-bar" role="tablist" aria-label="Jobs, oldest to newest" hidden></div>
+            <div class="jobs">
+                <article class="job" id="job-infosys" data-company="Infosys" data-from="2025-05" data-to="">
+                    <div>
+                        <p class="dates">May 2025 to present</p>
+                        <h3>React.js Developer</h3>
+                        <p class="org">Infosys, Pune</p>
+                        <p>Project: Bank of America</p>
+                    </div>
+                    <div>
+                        <ul class="duties">
+                            <li>Build responsive, high-performance web applications with React, TypeScript and Chakra UI</li>
+                            <li>Manage state with Redux and asynchronous API calls with Redux Thunk</li>
+                            <li>Turn wireframes into production-ready interfaces alongside design teams</li>
+                            <li>Strengthen security with Content Security Policy headers and secure front-end practices</li>
+                            <li>Review code in a Bitbucket-based Git workflow</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="job" id="job-avinya" data-company="Avinya TechSoft" data-from="2024-09" data-to="2025-04">
+                    <div>
+                        <p class="dates">September 2024 to April 2025</p>
+                        <h3>React.js Developer</h3>
+                        <p class="org">Avinya TechSoft, Pune</p>
+                        <p>Project: ORION's Avenuir (ARC)</p>
+                    </div>
+                    <div>
+                        <ul class="duties">
+                            <li>Built reusable components for CSM audit with TypeScript and Material UI</li>
+                            <li>Worked with cross-functional teams to turn design specifications into working front ends</li>
+                            <li>Delivered responsive user experiences across the project</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="job" id="job-ascendion" data-company="Ascendion" data-from="2022-07" data-to="2024-04">
+                    <div>
+                        <p class="dates">July 2022 to April 2024</p>
+                        <h3>Senior Associate Software Engineer</h3>
+                        <p class="org">Ascendion, Bangalore</p>
+                        <p>Project: KPMG's Audit Management Platform</p>
+                    </div>
+                    <div>
+                        <ul class="results">
+                            <li><strong>20%</strong> less development time</li>
+                            <li><strong>15%</strong> faster API responses</li>
+                            <li><strong>10%</strong> more efficient API queries</li>
+                        </ul>
+                        <ul class="duties">
+                            <li>Developed more than 15 React UI components</li>
+                            <li>Created a reusable Syncfusion component set that sped up future features</li>
+                            <li>Built custom React services integrated with RESTful APIs and Node.js</li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="job" id="job-collabera" data-company="Collabera" data-from="2021-06" data-to="2022-07">
+                    <div>
+                        <p class="dates">June 2021 to July 2022</p>
+                        <h3>Associate Software Engineer</h3>
+                        <p class="org">Collabera, Bangalore</p>
+                        <p>Project: Microsoft's Contoso AI</p>
+                    </div>
+                    <div>
+                        <ul class="results">
+                            <li><strong>30%</strong> less deployment time</li>
+                            <li><strong>25%</strong> higher reliability</li>
+                            <li><strong>20%</strong> higher client satisfaction</li>
+                        </ul>
+                        <ul class="duties">
+                            <li>Analysed more than 10 functional requirements in a client-facing role with international clients</li>
+                            <li>Worked with development teams to adopt CI/CD</li>
+                            <li>Tracked progress, reported on specifications and flagged conflicts early to reduce delays</li>
+                        </ul>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills: to add one, copy a <li>. data-used lists the jobs and projects where you used it -->
+        <section class="band skills" id="skills">
+            <div class="skills-head">
+                <h2>Skills</h2>
+                <div class="filters" role="group" aria-label="Filter skills" hidden>
+                    <button type="button" data-filter="all" aria-pressed="true">All</button>
+                    <button type="button" data-filter="front" aria-pressed="false">Front end</button>
+                    <button type="button" data-filter="back" aria-pressed="false">Back end</button>
+                    <button type="button" data-filter="tools" aria-pressed="false">Tools</button>
+                    <button type="button" id="shake">Shake</button>
+                </div>
+            </div>
+            <p class="skill-info" id="skill-info" role="status" hidden>Select a skill to see where I've used it, or drag one and throw it.</p>
+            <ul class="pit" id="pit">
+                <li><button type="button" class="ball big" data-group="front" data-used="Infosys, Avinya TechSoft, Ascendion, QKart, QTify"><img src="./assets/skills-icon/reactjs.png" alt="" draggable="false" /><span>React</span></button></li>
+                <li><button type="button" class="ball big text" data-group="front" data-used="Infosys, Avinya TechSoft"><span>TypeScript</span></button></li>
+                <li><button type="button" class="ball big" data-group="front" data-used="QTrip"><img src="./assets/skills-icon/javascript--v1.png" alt="" draggable="false" /><span>JavaScript</span></button></li>
+                <li><button type="button" class="ball big" data-group="front" data-used="Infosys"><img src="./assets/skills-icon/redux.png" alt="" draggable="false" /><span>Redux</span></button></li>
+                <li><button type="button" class="ball text" data-group="front" data-used=""><span>Next.js</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used="Infosys"><img src="./assets/skills-icon/chakra-ui.png" alt="" draggable="false" /><span>Chakra UI</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used="Avinya TechSoft, QTify"><img src="./assets/skills-icon/material-ui.png" alt="" draggable="false" /><span>Material UI</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used=""><img src="./assets/skills-icon/Tailwind_CSS_Logo.svg.png" alt="" draggable="false" /><span>Tailwind</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used=""><img src="./assets/skills-icon/bootstrap.png" alt="" draggable="false" /><span>Bootstrap</span></button></li>
+                <li><button type="button" class="ball text" data-group="front" data-used="Ascendion"><span>Syncfusion</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used="QTrip"><img src="./assets/skills-icon/html-5--v1.png" alt="" draggable="false" /><span>HTML</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used="QTrip"><img src="./assets/skills-icon/css3.png" alt="" draggable="false" /><span>CSS</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used=""><img src="./assets/skills-icon/sass.png" alt="" draggable="false" /><span>Sass</span></button></li>
+                <li><button type="button" class="ball" data-group="front" data-used=""><img src="./assets/skills-icon/jquery.png" alt="" draggable="false" /><span>jQuery</span></button></li>
+                <li><button type="button" class="ball big" data-group="back" data-used="Ascendion, QKart"><img src="./assets/skills-icon/nodejs.png" alt="" draggable="false" /><span>Node.js</span></button></li>
+                <li><button type="button" class="ball" data-group="back" data-used=""><img src="./assets/skills-icon/express.js.png" alt="" draggable="false" /><span>Express</span></button></li>
+                <li><button type="button" class="ball big text" data-group="back" data-used="Ascendion, QKart"><span>REST APIs</span></button></li>
+                <li><button type="button" class="ball big" data-group="back" data-used="QKart"><img src="./assets/skills-icon/mongodb.png" alt="" draggable="false" /><span>MongoDB</span></button></li>
+                <li><button type="button" class="ball text" data-group="back" data-used=""><span>Mongoose</span></button></li>
+                <li><button type="button" class="ball" data-group="back" data-used=""><img src="./assets/skills-icon/mysql-logo.png" alt="" draggable="false" /><span>MySQL</span></button></li>
+                <li><button type="button" class="ball" data-group="tools" data-used="Infosys, Ascendion"><img src="./assets/skills-icon/git.png" alt="" draggable="false" /><span>Git</span></button></li>
+                <li><button type="button" class="ball" data-group="tools" data-used="QKart, QTify, QTrip, XBoard"><img src="./assets/skills-icon/github.png" alt="" draggable="false" class="github" /><span>GitHub</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used="Infosys"><span>Bitbucket</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used=""><span>Azure DevOps</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used=""><span>Jira</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used=""><span>Postman</span></button></li>
+                <li><button type="button" class="ball" data-group="tools" data-used="QTrip, XBoard"><img src="./assets/skills-icon/external-netlify-a-cloud-computing-company-that-offers-hosting-and-serverless-backend-services-for-static-websites-logo-shadow-tal-revivo.png" alt="" draggable="false" /><span>Netlify</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used="QKart, QTify, QTrip"><span>Vercel</span></button></li>
+                <li><button type="button" class="ball text" data-group="tools" data-used="QTrip"><span>Render</span></button></li>
             </ul>
-        </div>
-    </div>
-    
-    <!-- Live Background section start -->
-    <div class="gradient-bg">
-        <svg xmlns="http://www.w3.org/2000/svg">
-            <defs>
-                <filter id="goo">
-                    <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
-                    <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8"
-                        result="goo" />
-                    <feBlend in="SourceGraphic" in2="goo" />
-                </filter>
-            </defs>
-        </svg>
-        <div class="gradients-container">
-            <div class="g1"></div>
-            <div class="g2"></div>
-            <div class="g3"></div>
-            <div class="g4"></div>
-            <div class="g5"></div>
-            <div class="interactive"></div>
-        </div>
-    </div>
-    <!-- live Background section end -->
+            <p class="also">How I work: CI/CD, object-oriented design, responsive design, Content Security Policy, unit and integration testing, and code review.</p>
+        </section>
 
-    <!-- about me section start -->
-    <!-- about section starts -->
-    <section class="about" id="about">
-        <h2 class="heading "><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
-
-        <div class="row">
-
-            <div class="image">
-                <img draggable="false" class="tilt" src="./assets/tejas-image.jpg" alt="">
-            </div>
-            <div class="content">
-                <h3>I'm Tejas</h3>
-                <span class="tag">Full Stack Developer</span>
-
-                <p>A dedicated and proficient software developer with around 3 years of experience in designing,
-                    developing, and deployingscalablesoftware solutions. Skilled in multiple programming languages,
-                    with a strong foundation in object-oriented design principlesandbest practices.
-                    Experienced in full-stack development, with a focus on front-end frameworks like React.JS and
-                    back-endtechnologies such as Node.JS and Express.JS. Proven track record in creating efficient,
-                    reusable components and implementingContinuous Integration/Continuous Deployment (CI/CD)
-                    practices to enhance software delivery and reliability. Demonstratedcapability in development,
-                    bug fixing, end-to-end testing, and maintaining application integrity.
-                </p>
-
-                <div class="box-container">
-                    <!-- <div class="box">
-              <p><span> age: </span> 20</p>
-              <p><span> phone : </span> +91 XXX-XXX-XXXX</p>
-            </div> -->
-                    <div class="box">
-                        <p><span> email : </span> tejasvarpe12@gmail.com</p>
-                        <p><span> place : </span> Pune, India - 411006</p>
-                    </div>
-                </div>
-
-                <div class="resumebtn">
-                    <a href="./assets/resume/Tejas Varpe Resume.pdf" target="_blank" class="btn"><span>Resume</span>
-                        <i class="fas fa-chevron-right"></i>
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-    <!-- about section ends -->
-
-    <!-- skills section starts -->
-    <section class="skills" id="skills">
-
-        <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
-
-        <div class="container">
-            <div class="row" id="skillsContainer">
-                <!-- <div class="bar">
-                    <div class="info">
-                        <img src="https://img.icons8.com/color/48/000000/adobe-xd.png" />
-                        <span>AdobeXD</span>
-                    </div>
-                </div> -->
-            </div>
-        </div>
-    </section>
-    <!-- skills section ends -->
-
-
-    <!-- education section starts -->
-    <section class="education" id="education">
-
-        <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
-
-        <p class="qoute">Education is not the learning of facts, but the training of the mind to think.</p>
-
-        <div class="box-container">
-
-            <div class="box">
-                <div class="image">
-                    <img draggable="false" src="./assets/collage-images/sae.jpg" alt="">
-                </div>
-                <div class="content">
-                    <h3>Bachelor of Engineering in Computer Engineering</h3>
-                    <p>Sinhgad Academy Of Engineering, Kondhwa, Pune | SPPU</p>
-                    <h4>2015-2020 | First-Class</h4>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="image">
-                    <img draggable="false" src="./assets/collage-images/aissms.jpg" alt="">
-                </div>
-                <div class="content">
+        <!-- Education -->
+        <section class="band education" id="education">
+            <h2>Education</h2>
+            <div class="schools">
+                <article>
+                    <img src="./assets/collage-images/sae.jpg" width="322" height="157" alt="Sinhgad Academy of Engineering campus" loading="lazy" />
+                    <h3>Bachelor of Engineering, Computer Engineering</h3>
+                    <p>Sinhgad Academy of Engineering, Kondhwa, Pune (SPPU)</p>
+                    <p class="dates">2015 to 2020, First Class</p>
+                </article>
+                <article>
+                    <img src="./assets/collage-images/aissms.jpg" width="326" height="155" alt="AISSMS Polytechnic campus" loading="lazy" />
                     <h3>Diploma in Computer Engineering</h3>
-                    <p>AISSMS, Polytechnic | MSBTE</p>
-                    <h4>2012-2015 | Distinction</h4>
-                </div>
-            </div>
-
-            <div class="box">
-                <div class="image">
-                    <img draggable="false" src="./assets/collage-images/ssc.png" alt="">
-                </div>
-                <div class="content">
+                    <p>AISSMS Polytechnic, Pune (MSBTE)</p>
+                    <p class="dates">2012 to 2015, Distinction</p>
+                </article>
+                <article>
+                    <img src="./assets/collage-images/ssc.png" width="531" height="358" alt="State board office building in Pune" loading="lazy" />
                     <h3>Secondary School Certificate</h3>
-                    <p>SRMA, Prashala | MH-Board</p>
-                    <h4>2011-2012 | Distinction</h4>
-                </div>
+                    <p>SRMA Prashala (Maharashtra Board)</p>
+                    <p class="dates">2011 to 2012, Distinction</p>
+                </article>
             </div>
+            <p class="fellowship"><strong>Fellowship in Software Development (React and Node.js)</strong> Crio.do, June 2023 to 2024</p>
+        </section>
 
+        <!-- Contact -->
+        <section class="band contact" id="contact">
+            <div>
+                <h2>Get in touch</h2>
+                <p>Have a role or a project in mind? Send me a message, or email me directly.</p>
+                <p><a class="email" href="mailto:tejasvarpe12@gmail.com">tejasvarpe12@gmail.com</a></p>
+                <p><button class="button" id="copy-email" type="button" hidden>Copy email address</button></p>
+                <p>Pune, India 411006</p>
+            </div>
+            <form id="contact-form">
+                <label for="name">Name</label>
+                <input id="name" name="name" type="text" autocomplete="name" required />
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+                <button class="button primary" type="submit">Write email</button>
+                <p class="form-note" id="form-note" role="status">This opens your email app with the message filled in.</p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© <span id="year">2026</span> Tejas Varpe</p>
+        <a href="#home">Back to top</a>
+    </footer>
+
+    <!-- Live project preview -->
+    <dialog id="preview" aria-labelledby="preview-title">
+        <div class="preview-bar">
+            <h2 id="preview-title">Preview</h2>
+            <div class="preview-sizes" role="group" aria-label="Preview size">
+                <button type="button" data-size="desktop" aria-pressed="true">Desktop</button>
+                <button type="button" data-size="phone" aria-pressed="false">Phone</button>
+            </div>
+            <a id="preview-link" href="#" target="_blank" rel="noopener">Open in new tab</a>
+            <button type="button" id="preview-close">Close</button>
         </div>
-    </section>
-    <!-- education section ends -->
+        <div class="preview-stage"><p>Loading the live site…</p><iframe id="preview-frame" title="Live project preview" sandbox="allow-scripts allow-same-origin allow-forms allow-popups"></iframe></div>
+    </dialog>
 
-
-    <!-- work project section starts -->
-    <section class="work" id="work">
-
-        <h2 class="heading"><i class="fas fa-laptop-code"></i> Projects <span>Made</span></h2>
-
-        <div class="box-container">
-
-            <div class="box tilt">
-                <img draggable="false" src="./assets/project-images/qkart.png" alt="" />
-                <div class="content">
-                    <div class="tag">
-                        <h3>QKart - E-Shopping</h3>
-                    </div>
-                    <div class="desc">
-                        <p>QKart is an e-commerce application offering a variety of products for customers to choose
-                            from. </p>
-                        <div class="btns">
-                            <a href="https://varpe1996-me-qkart-frontend-v2.vercel.app/" class="btn" target="_blank"><i
-                                    class="fas fa-eye"></i> View</a>
-                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_QKART_FRONTEND_V2" class="btn"
-                                target="_blank">Code <i class="fas fa-code"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="box tilt">
-                <img draggable="false" src="./assets/project-images/qtrip.png" alt="" />
-                <div class="content">
-                    <div class="tag">
-                        <h3>QTrip - Adventure Planning</h3>
-                    </div>
-                    <div class="desc">
-                        <p>QTrip is a travel website aimed at travellers looking for a multitude of adventures in
-                            different cities. </p>
-                        <div class="btns">
-                            <a href="https://tejas-qtrip-dynamic.vercel.app/" class="btn" target="_blank"><i
-                                    class="fas fa-eye"></i> View</a>
-                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_QTRIPDYNAMIC" class="btn"
-                                target="_blank">Code <i class="fas fa-code"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="box tilt">
-                <img draggable="false" src="./assets/project-images/qtify.png" alt="" />
-                <div class="content">
-                    <div class="tag">
-                        <h3>QTify - Music Streaming</h3>
-                    </div>
-                    <div class="desc">
-                        <p>QTify is a song-browsing application built from scratch using ReactJS paired with Material UI
-                            and Swiper to deliver a seamless and aesthetic user interface, offering songs from different
-                            albums and genres for music lovers.</p>
-                        <div class="btns">
-                            <a href="https://tejas-qtify.vercel.app/" class="btn" target="_blank"><i
-                                    class="fas fa-eye"></i> View</a>
-                            <a href="https://github.com/tejasvarpe12/L-square-QTify" class="btn" target="_blank">Code <i
-                                    class="fas fa-code"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="box tilt">
-                <img draggable="false" src="./assets/project-images/xboard.png" alt="" />
-                <div class="content">
-                    <div class="tag">
-                        <h3>XBoard - Latest News</h3>
-                    </div>
-                    <div class="desc">
-                        <p>XBoard is a News Feed website that will feature the latest news for select topics, from
-                            Flipboard.</p>
-                        <div class="btns">
-                            <a href="https://tejas-xboard-news.netlify.app/" class="btn" target="_blank"><i
-                                    class="fas fa-eye"></i> View</a>
-                            <a href="https://github.com/tejasvarpe12/varpe1996-ME_BUILDOUT_XBOARD" class="btn"
-                                target="_blank">Code <i class="fas fa-code"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-
-    </section>
-    <!-- work project section ends -->
-
-    <!-- experience section starts -->
-    <section class="experience" id="experience">
-
-        <h2 class="heading"><i class="fas fa-briefcase"></i> Experience </h2>
-
-        <div class="timeline">
-
-            <div class="container right">
-                <div class="content">
-                    <div class="tag">
-                        <h2>CRIO Full-Stack Developement</h2>
-                    </div>
-                    <div class="desc">
-                        <h3>Full Stack Developer</h3>
-                        <p>June 2023 - present</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container left">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Ascendiion Engineering</h2>
-                    </div>
-                    <div class="desc">
-                        <h3>Senior Associate Engineer</h3>
-                        <p>July 2022 - Apr 2024</p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container right">
-                <div class="content">
-                    <div class="tag">
-                        <h2>Collabera Technology</h2>
-                    </div>
-                    <div class="desc">
-                        <h3>Associate Engineer</h3>
-                        <p>July 2021 - July 2022</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        </div>
-
-    </section>
-    <!-- experience section ends -->
-
-    <!-- contact section starts -->
-    <section class="contact" id="contact">
-
-        <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
-
-        <div class="container">
-            <div class="content">
-                <div class="image-box">
-                    <img draggable="false" src="./assets/contact1.png" alt="">
-                </div>
-                <form id="contact-form">
-
-                    <div class="form-group">
-                        <div class="field">
-                            <input type="text" name="name" placeholder="Name" required>
-                            <i class='fas fa-user'></i>
-                        </div>
-                        <div class="field">
-                            <input type="text" name="email" placeholder="Email" required>
-                            <i class='fas fa-envelope'></i>
-                        </div>
-                        <div class="field">
-                            <input type="text" name="phone" placeholder="Phone">
-                            <i class='fas fa-phone-alt'></i>
-                        </div>
-                        <div class="message">
-                            <textarea placeholder="Message" name="message" required></textarea>
-                            <i class="fas fa-comment-dots"></i>
-                        </div>
-                    </div>
-                    <div class="button-area">
-                        <button type="submit">
-                            Submit <i class="fa fa-paper-plane"></i></button>
-                    </div>
-                </form>
-            </div>
-        </div>
-    </section>
-    <!-- contact section ends -->
-
-
-    <!-- footer section starts -->
-    <section class="footer">
-
-        <div class="box-container">
-
-            <div class="box">
-                <h3>Tejas's Portfolio</h3>
-                <p>Thank you for visiting my personal portfolio website. Connect with me over socials. <br /> <br /></p>
-            </div>
-
-            <div class="box">
-                <h3>quick links</h3>
-                <a href="#home"><i class="fas fa-chevron-circle-right"></i> home</a>
-                <a href="#about"><i class="fas fa-chevron-circle-right"></i> about</a>
-                <a href="#skills"><i class="fas fa-chevron-circle-right"></i> skills</a>
-                <a href="#education"><i class="fas fa-chevron-circle-right"></i> education</a>
-                <a href="#work"><i class="fas fa-chevron-circle-right"></i> work</a>
-                <a href="#experience"><i class="fas fa-chevron-circle-right"></i> experience</a>
-            </div>
-
-            <div class="box">
-                <h3>contact info</h3>
-                <p> <i class="fas fa-phone"></i>+91 XXX-XXX-XXXX</p>
-                <p> <i class="fas fa-envelope"></i>tejasvarpe12gmail.com</p>
-                <p> <i class="fas fa-map-marked-alt"></i>Pune, India- 411006</p>
-                <div class="share">
-
-                    <a href="https://www.linkedin.com/in/tejasvarpe12" class="fab fa-linkedin" aria-label="LinkedIn"
-                        target="_blank"></a>
-                    <a href="https://github.com/tejasvarpe12" class="fab fa-github" aria-label="GitHub"
-                        target="_blank"></a>
-                    <a href="mailto:tejasvarpe12@gmail.com" class="fas fa-envelope" aria-label="Mail"
-                        target="_blank"></a>
-                    <a href="https://x.com/tejasvarpe12" class="fab fa-twitter" aria-label="Twitter"
-                        target="_blank"></a>
-                </div>
-            </div>
-        </div>
-
-        <h1 class="credit">Developed with <i class="fa fa-heart pulse"></i> by <a
-                href="https://www.linkedin.com/in/tejasvarpe12"> Tejas Varpe</a></h1>
-
-    </section>
-    <!-- footer section ends -->
-
-
-    <!-- scroll top btn -->
-    <a href="#home" aria-label="ScrollTop" class="fas fa-angle-up" id="scroll-top"></a>
-    <!-- scroll back to top -->
-
-
-    <!-- ==== ALL MAJOR JAVASCRIPT CDNS STARTS ==== -->
-    <!-- jquery cdn -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"
-        integrity="sha512-894YE6QWD5I59HgZOGReFYm4dnWc1Qt5NtvYSaNcOP+u1T9qYdvdihz0PPSiiqn/+/3e7Jo4EaG7TubfWGUrMQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- typed.js cdn -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.5/typed.min.js"
-        integrity="sha512-1KbKusm/hAtkX5FScVR5G36wodIMnVd/aP04af06iyQTkD17szAMGNmxfNH+tEuFp3Og/P5G32L1qEC47CZbUQ=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- particle.js links -->
-    <script src="./assets/js/particles.min.js"></script>
-    <script src="./assets/js/app.js"></script>
-
-    <!-- vanilla tilt.js links -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"
-        integrity="sha512-SttpKhJqONuBVxbRcuH0wezjuX+BoFoli0yPsnrAADcHsQMW8rkR84ItFHGIkPvhnlRnE2FaifDOUw+EltbuHg=="
-        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-    <!-- scroll reveal anim -->
-    <script src="https://unpkg.com/scrollreveal"></script>
-
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-
-    <!-- ==== ALL MAJOR JAVASCRIPT CDNS ENDS ==== -->
-
-
-    <script type="module" src="./script.js"></script>
+    <script src="./script.js"></script>
 </body>
 
 </html>
